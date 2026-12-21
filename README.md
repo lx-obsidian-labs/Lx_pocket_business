@@ -1,5 +1,7 @@
 # LX Pocket Business
 
+**Documentation:** [Documentation index](docs/DOCS_INDEX.md)
+
 Offline-first Android recordkeeping for South African freelancers and small businesses. Core use requires no account, internet connection or paid API. Android only for the current release.
 
 ## Current status
